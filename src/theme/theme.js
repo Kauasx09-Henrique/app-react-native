@@ -1,0 +1,41 @@
+export const theme = {
+  colors: {
+    navy: '#132A3A',
+    teal: '#087F8C',
+    amber: '#F4B942',
+    background: '#F4F7FA',
+    surface: '#FFFFFF',
+    border: '#D9E2EA',
+    textPrimary: '#132A3A',
+    textSecondary: '#64748B',
+    success: '#16845B',
+    warning: '#B45309',
+    error: '#C24142',
+    white: '#FFFFFF',
+  },
+  fonts: {
+    regular: 'Inter_400Regular',
+    medium: 'Inter_500Medium',
+    semiBold: 'Inter_600SemiBold',
+    bold: 'Inter_700Bold',
+  },
+  typography: {
+    h1: { fontSize: 32, lineHeight: 40, fontFamily: 'Inter_700Bold' },
+    h2: { fontSize: 24, lineHeight: 32, fontFamily: 'Inter_700Bold' },
+    h3: { fontSize: 20, lineHeight: 28, fontFamily: 'Inter_600SemiBold' },
+    body: { fontSize: 16, lineHeight: 24, fontFamily: 'Inter_400Regular' },
+    label: { fontSize: 14, lineHeight: 20, fontFamily: 'Inter_500Medium' },
+    clock: {
+      fontSize: 44,
+      lineHeight: 52,
+      fontFamily: 'Inter_700Bold',
+      fontVariant: ['tabular-nums'],
+    },
+  },
+  radius: {
+    sm: 8,
+    md: 12,
+    lg: 16,
+    full: 999,
+  },
+};
