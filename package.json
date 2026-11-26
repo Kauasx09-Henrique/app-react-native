@@ -3,10 +3,21 @@
   "version": "1.0.0",
   "main": "index.js",
   "dependencies": {
-    "expo": "~58.0.26",
+    "@expo-google-fonts/inter": "^0.4.2",
+    "@react-native-async-storage/async-storage": "2.2.0",
+    "@react-native-community/netinfo": "12.0.1",
+    "expo": "~58.1.0",
+    "expo-blur": "~58.0.6",
+    "expo-font": "~58.0.12",
+    "expo-linear-gradient": "~58.0.4",
+    "expo-location": "~58.0.23",
     "expo-status-bar": "~58.0.5",
+    "lucide-react-native": "^1.80.0",
+    "pdfkit": "^0.21.0",
     "react": "19.3.0",
-    "react-native": "0.88.1"
+    "react-native": "0.88.1",
+    "react-native-svg": "15.16.0",
+    "react-native-toast-message": "^2.5.2"
   },
   "scripts": {
     "start": "expo start",
